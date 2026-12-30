@@ -1,0 +1,42 @@
+Benchmark Suites Data License and Attribution
+=============================================
+
+The evaluation code in this repository (`typeret_benchmark/`, `scripts/`,
+`tests/`) is licensed under the Apache License, Version 2.0 (see `../LICENSE`).
+
+The benchmark dataset files under `suites/` contain items derived from multiple
+open Japanese corpora as well as synthetic items authored for typeret. Each
+item retains its `source` field (summarized in `../manifest.json`) and remains
+subject to its original upstream license terms:
+
+- `wikimedia/wikipedia:20231101.ja` — Wikipedia Japanese contributors,
+  Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+- `p1atdev/ja-stackoverflow` — Stack Overflow contributors (Japanese),
+  Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+  https://creativecommons.org/licenses/by-sa/4.0/
+
+- `tatoeba.org` — Tatoeba contributors,
+  Creative Commons Attribution 2.0 France (CC BY 2.0 FR)
+  https://creativecommons.org/licenses/by/2.0/fr/
+
+- `HuggingFaceFW/fineweb-2` — HuggingFaceFW / FineWeb-2,
+  Open Data Commons Attribution License (ODC-BY 1.0)
+  https://opendatacommons.org/licenses/by/1-0/
+
+- `kokkai.ndl.go.jp` — National Diet Library (国会会議録検索システム),
+  Public-domain / Japanese Diet proceedings records
+
+- `Human-Convs/Bluesky-Japanese-Multi-Turn-Conversations` —
+  Derived from the public dataset on Hugging Face; subject to the dataset and
+  original post authors' rights and terms.
+
+- `synthetic` (`suites/eval_user_dict.jsonl`) and `v92_helium_c7_cross_qa`
+  (`suites/cap_terms_context.jsonl`) — Authored by typeret contributors and
+  licensed under Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+
+Because `dev` and `c1`–`c5` include items derived from CC BY-SA 4.0 sources,
+redistribution of those suites as a whole is governed by CC BY-SA 4.0 in
+addition to the attribution notices above.

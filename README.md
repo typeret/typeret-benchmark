@@ -90,3 +90,8 @@ python3 scripts/evaluate.py \
 ## Data Sources
 
 Public items in `suites/` are derived from open Japanese corpora (Wikipedia JA, Tatoeba, 国会会議録, Japanese StackOverflow, FineWeb-2, Bluesky Japanese conversations) and synthetic capability prompts (user dictionary, screen terms, synthetic QWERTY typos). See `manifest.json` for per-suite source counts.
+
+## License
+
+- **Code** (`typeret_benchmark/`, `scripts/`, `tests/`): Licensed under the [Apache License, Version 2.0](LICENSE).
+- **Benchmark suites** (`suites/`): Derived from open corpora and synthetic prompts; see [`suites/LICENSE`](suites/LICENSE) for per-source attribution and licensing terms (including CC BY-SA 4.0 for Wikipedia JA and Japanese StackOverflow items, CC BY 2.0 for Tatoeba, ODC-BY 1.0 for FineWeb-2, and CC BY 4.0 for typeret synthetic items).
