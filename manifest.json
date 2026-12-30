@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-30T14:39:42Z",
+  "multi_reference_variants": true,
+  "total_rows": 1623,
+  "total_evaluated_items": 1661,
+  "suites": {
+    "dev": {
+      "file": "suites/eval_core_v9_dev.jsonl",
+      "count": 500,
+      "evaluated_items": 500,
+      "by_tag": {
+        "clean": 460,
+        "synth_typo": 40
+      },
+      "by_domain": {
+        "business": 101,
+        "general": 101,
+        "it": 224,
+        "sns": 74
+      },
+      "by_source": {
+        "HuggingFaceFW/fineweb-2": 51,
+        "Human-Convs/Bluesky-Japanese-Multi-Turn-Conversations": 74,
+        "kokkai.ndl.go.jp": 80,
+        "p1atdev/ja-stackoverflow": 223,
+        "tatoeba.org": 36,
+        "wikimedia/wikipedia:20231101.ja": 36
+      },
+      "multi_variant_items": 114,
+      "total_variants": 634
+    },
+    "c1": {
+      "file": "suites/cap_idiom_lexical.jsonl",
+      "count": 150,
+      "evaluated_items": 150,
+      "by_tag": {
+        "general_context": 75,
+        "it_context": 75
+      },
+      "by_domain": {
+        "general": 75,
+        "it": 75
+      },
+      "by_source": {
+        "HuggingFaceFW/fineweb-2": 13,
+        "p1atdev/ja-stackoverflow": 75,
+        "tatoeba.org": 52,
+        "wikimedia/wikipedia:20231101.ja": 10
+      },
+      "multi_variant_items": 34,
+      "total_variants": 197
+    },
+    "c2": {
+      "file": "suites/cap_short_boundary.jsonl",
+      "count": 150,
+      "evaluated_items": 150,
+      "by_tag": {
+        "no_ctx": 75,
+        "with_before": 75
+      },
+      "by_domain": {
+        "business": 9,
+        "general": 103,
+        "it": 33,
+        "sns": 5
+      },
+      "by_source": {
+        "HuggingFaceFW/fineweb-2": 23,
+        "Human-Convs/Bluesky-Japanese-Multi-Turn-Conversations": 5,
+        "kokkai.ndl.go.jp": 9,
+        "p1atdev/ja-stackoverflow": 33,
+        "tatoeba.org": 41,
+        "wikimedia/wikipedia:20231101.ja": 39
+      },
+      "multi_variant_items": 21,
+      "total_variants": 171
+    },
+    "c3": {
+      "file": "suites/cap_typo_and_guard.jsonl",
+      "count": 160,
+      "evaluated_items": 160,
+      "by_tag": {
+        "protected_code": 100,
+        "synth_typo": 60
+      },
+      "by_domain": {
+        "general": 94,
+        "it": 66
+      },
+      "by_source": {
+        "HuggingFaceFW/fineweb-2": 29,
+        "p1atdev/ja-stackoverflow": 66,
+        "tatoeba.org": 31,
+        "wikimedia/wikipedia:20231101.ja": 34
+      },
+      "multi_variant_items": 40,
+      "total_variants": 209
+    },
+    "c4": {
+      "file": "suites/cap_context_80_after.jsonl",
+      "count": 112,
+      "evaluated_items": 150,
+      "by_tag": {
+        "after_contrast": 38,
+        "after_invariant": 39,
+        "autochunk": 35
+      },
+      "by_domain": {
+        "business": 2,
+        "general": 104,
+        "it": 6
+      },
+      "by_source": {
+        "HuggingFaceFW/fineweb-2": 31,
+        "kokkai.ndl.go.jp": 2,
+        "p1atdev/ja-stackoverflow": 6,
+        "tatoeba.org": 31,
+        "wikimedia/wikipedia:20231101.ja": 42
+      },
+      "multi_variant_items": 25,
+      "total_variants": 183
+    },
+    "c5": {
+      "file": "suites/cap_num_date_fidelity.jsonl",
+      "count": 100,
+      "evaluated_items": 100,
+      "by_tag": {
+        "arabic_num": 20,
+        "counter": 20,
+        "date": 20,
+        "kanji_num": 20,
+        "time": 20
+      },
+      "by_domain": {
+        "business": 24,
+        "general": 75,
+        "sns": 1
+      },
+      "by_source": {
+        "HuggingFaceFW/fineweb-2": 14,
+        "Human-Convs/Bluesky-Japanese-Multi-Turn-Conversations": 1,
+        "kokkai.ndl.go.jp": 24,
+        "tatoeba.org": 37,
+        "wikimedia/wikipedia:20231101.ja": 24
+      },
+      "multi_variant_items": 24,
+      "total_variants": 138
+    },
+    "c6": {
+      "file": "suites/eval_user_dict.jsonl",
+      "count": 256,
+      "evaluated_items": 256,
+      "by_tag": {
+        "adopt": 32,
+        "ascii_boundary_noise": 7,
+        "ascii_prefix_noise": 23,
+        "en_casing": 8,
+        "en_jp_mixed_multi": 16,
+        "internal_tool_ascii": 12,
+        "kana_homophone_noise": 8,
+        "kana_substring_noise": 26,
+        "kana_to_en": 8,
+        "keep_general": 32,
+        "product_kana_reading": 8,
+        "rare_name": 16,
+        "rare_person_name": 12,
+        "reading_outside_typo": 16,
+        "same_reading_both_reject": 16,
+        "same_reading_select": 16
+      },
+      "by_domain": {
+        "unspecified": 256
+      },
+      "by_source": {
+        "synthetic": 256
+      },
+      "multi_variant_items": 19,
+      "total_variants": 275
+    },
+    "c7": {
+      "file": "suites/cap_terms_context.jsonl",
+      "count": 195,
+      "evaluated_items": 195,
+      "by_tag": {
+        "terms_adopt_ascii": 19,
+        "terms_adopt_homophone": 20,
+        "terms_adopt_proper": 20,
+        "terms_d_override": 38,
+        "terms_prefix_trap": 48,
+        "terms_reject_homophone_trap": 25,
+        "terms_reject_noise": 25
+      },
+      "by_domain": {
+        "terms_context": 195
+      },
+      "by_source": {
+        "v92_helium_c7_cross_qa": 195
+      },
+      "multi_variant_items": 0,
+      "total_variants": 195
+    }
+  }
+}
