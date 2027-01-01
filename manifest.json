@@ -27,8 +27,8 @@
         "tatoeba.org": 36,
         "wikimedia/wikipedia:20231101.ja": 36
       },
-      "multi_variant_items": 114,
-      "total_variants": 634
+      "multi_variant_items": 120,
+      "total_variants": 648
     },
     "c1": {
       "file": "suites/cap_idiom_lexical.jsonl",
@@ -48,8 +48,8 @@
         "tatoeba.org": 52,
         "wikimedia/wikipedia:20231101.ja": 10
       },
-      "multi_variant_items": 34,
-      "total_variants": 197
+      "multi_variant_items": 43,
+      "total_variants": 207
     },
     "c2": {
       "file": "suites/cap_short_boundary.jsonl",
@@ -73,8 +73,8 @@
         "tatoeba.org": 41,
         "wikimedia/wikipedia:20231101.ja": 39
       },
-      "multi_variant_items": 21,
-      "total_variants": 171
+      "multi_variant_items": 23,
+      "total_variants": 173
     },
     "c3": {
       "file": "suites/cap_typo_and_guard.jsonl",
@@ -118,8 +118,8 @@
         "tatoeba.org": 31,
         "wikimedia/wikipedia:20231101.ja": 42
       },
-      "multi_variant_items": 25,
-      "total_variants": 183
+      "multi_variant_items": 31,
+      "total_variants": 189
     },
     "c5": {
       "file": "suites/cap_num_date_fidelity.jsonl",
@@ -144,8 +144,8 @@
         "tatoeba.org": 37,
         "wikimedia/wikipedia:20231101.ja": 24
       },
-      "multi_variant_items": 24,
-      "total_variants": 138
+      "multi_variant_items": 26,
+      "total_variants": 141
     },
     "c6": {
       "file": "suites/eval_user_dict.jsonl",
@@ -175,8 +175,8 @@
       "by_source": {
         "synthetic": 256
       },
-      "multi_variant_items": 19,
-      "total_variants": 275
+      "multi_variant_items": 28,
+      "total_variants": 286
     },
     "c7": {
       "file": "suites/cap_terms_context.jsonl",
@@ -197,8 +197,8 @@
       "by_source": {
         "v92_helium_c7_cross_qa": 195
       },
-      "multi_variant_items": 0,
-      "total_variants": 195
+      "multi_variant_items": 10,
+      "total_variants": 205
     }
   }
 }
